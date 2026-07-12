@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://worthly.app/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://worthly.app/tools</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://worthly.app/tools/true-hourly</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://worthly.app/tools/purchase-converter</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://worthly.app/tools/subscription-drain</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://worthly.app/tools/side-hustle</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://worthly.app/tools/raise-simulator</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://worthly.app/tools/freelance-lab</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://worthly.app/guides</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://worthly.app/guides/true-hourly-rate</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://worthly.app/guides/subscription-audit</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://worthly.app/guides/price-in-hours</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://worthly.app/guides/freelance-pricing</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://worthly.app/guides/negotiate-raise</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://worthly.app/about</loc><changefreq>yearly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://worthly.app/contact</loc><changefreq>yearly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://worthly.app/privacy</loc><changefreq>yearly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://worthly.app/terms</loc><changefreq>yearly</changefreq><priority>0.4</priority></url>
+</urlset>

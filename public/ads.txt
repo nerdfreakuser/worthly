@@ -1,0 +1,3 @@
+# Replace with your AdSense publisher ID after approval:
+# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
+# Leave this file at your domain root — required for AdSense verification.
